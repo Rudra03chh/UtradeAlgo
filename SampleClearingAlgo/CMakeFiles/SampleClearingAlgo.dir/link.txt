@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -g -std=c++17 -Wall -fpermissive -fPIC   -shared  -o ../../bin/libSampleClearingAlgo.so CMakeFiles/SampleClearingAlgo.dir/externalInterface.cpp.o CMakeFiles/SampleClearingAlgo.dir/__/common/common.cpp.o CMakeFiles/SampleClearingAlgo.dir/sampleClearingAlgo.cpp.o 
