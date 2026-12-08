@@ -1,0 +1,35 @@
+[SYMBOL]
+symbolIdCEGammaShortingv3=UINT64:O:1:symbolIdCEGammaShortingv3
+Order Mode 1=UCHAR:0:0
+Acc Detail 1=ACCOUNT
+symbolIdPEGammaShortingv3=UINT64:O:1:symbolIdPEGammaShortingv3
+Order Mode 2=UCHAR:0:0
+Acc Detail 2=ACCOUNT
+
+[STRATEGY_PARAMS]
+trancheStartHourGammaShortingv3=UINT64:SPINBOX:0:99:9:0:SpinBox:0:0:0
+trancheStartMinGammaShortingv3=UINT64:SPINBOX:0:99:20:0:SpinBox:0:0:0
+lotSizeGammaShortingv3=UINT64:SPINBOX:0:99:65:0:SpinBox:0:0:0
+hedgeCooldownSecGammaShortingv3=UINT64:SPINBOX:0:99:0:0:SpinBox:0:0:0
+SEPARATOR=1
+exitHourGammaShortingv3=UINT64:SPINBOX:0:99:15:0:SpinBox:0:0:0
+exitMinGammaShortingv3=UINT64:SPINBOX:0:99:20:0:SpinBox:0:0:0
+maxLossGammaShortingv3=UINT64:SPINBOX:0:9999991:200000:0:SpinBox:0:0:0
+rateX1000GammaShortingv3=UINT64:SPINBOX:0:99:0:0:SpinBox:0:0:0
+SEPARATOR=1
+strikeStepGammaShortingv3=UINT64:SPINBOX:0:10000:50:0:SpinBox:0:0:0
+strikesRangeGammaShortingv3=UINT64:SPINBOX:0:99:40:0:SpinBox:0:0:0
+numTranchesGammaShortingv3=UINT64:SPINBOX:0:99:6:0:SpinBox:0:0:0
+trancheIntervalMinGammaShortingv3=UINT64:SPINBOX:0:99:60:0:SpinBox:0:0:0
+SEPARATOR=1
+notionalGammaShortingv3=UINT64:SPINBOX:0:99999999:75000000:0:SpinBox:0:0:0
+batchLotsGammaShortingv3=UINT64:SPINBOX:0:9999:20:0:SpinBox:0:0:0
+entrySliceLotsGammaShortingv3=UINT64:SPINBOX:0:9999:5:0:SpinBox:0:0:0
+squareoffGammaShortingv3=UINT64:SPINBOX:0:2:0:0:SpinBox:1:0:0
+SEPARATOR=1
+deltaGammaShortingv3=FLOAT:DSPINBOX:-1000000.00:1000000.00:0.00:0.00:2:P:GS3 Delta:0:1:0
+gammaGammaShortingv3=FLOAT:DSPINBOX:-1000000.00:1000000.00:0.00:0.00:2:P:GS3 Gamma:0:1:0
+thetaGammaShortingv3=FLOAT:DSPINBOX:-1000000.00:1000000.00:0.00:0.00:2:P:GS3 Theta:0:1:0
+poGammaShortingv3=FLOAT:DSPINBOX:-1000000.00:1000000.00:0.00:0.00:2:P:GS3 Points Out:0:1:0
+
+[OTHER]

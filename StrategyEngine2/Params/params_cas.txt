@@ -1,0 +1,10 @@
+[SYMBOL]
+SYMBOL LEG1=UINT64:C:1:Symbol Leg 1
+Order Mode 1=UCHAR:0:1
+Acc Detail 1=ACCOUNT
+
+[STRATEGY_PARAMS]
+SingleOrderLimit=UINT64:SPINBOX:0:99:0:0:SingleOrderLimit:1:0:0
+MaximumTradingQty=UINT64:SPINBOX:0:9999:0:0:MaximumTradingQty:1:0:0
+
+[OTHER]

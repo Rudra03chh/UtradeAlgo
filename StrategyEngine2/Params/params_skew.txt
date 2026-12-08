@@ -1,0 +1,27 @@
+[SYMBOL]
+entrySymIdSkew=UINT64:C:1:entrySymIdSkew
+Order Mode 1=UCHAR:0:0
+Acc Detail 1=ACCOUNT
+
+[STRATEGY_PARAMS]
+strikesRangeSkew=UINT64:SPINBOX:0:990:20:0:SpinBox:0:0:0
+strikeStepSkew=UINT64:SPINBOX:0:9900:50:0:SpinBox:0:0:0
+wingDeltaX100=UINT64:SPINBOX:0:99:25:0:SpinBox:0:0:0
+atmDeltaX100=UINT64:SPINBOX:0:99:50:0:SpinBox:0:0:0
+lambdaX100=UINT64:SPINBOX:0:99:100:0:SpinBox:0:0:0
+deltaThreshX100=UINT64:SPINBOX:0:99:500:0:SpinBox:0:0:0
+rateX1000=UINT64:SPINBOX:0:99:0:0:SpinBox:0:0:0
+qtySkew=UINT64:SPINBOX:0:99:65:0:SpinBox:0:0:0
+notionalSkew=UINT64:SPINBOX:0:90000000:62000000:0:SpinBox:0:0:0
+lotSizeSkew=UINT64:SPINBOX:0:99:65:0:SpinBox:0:0:0
+exitHourSkew=UINT64:SPINBOX:0:99:17:0:SpinBox:0:0:0
+exitMinSkew=UINT64:SPINBOX:0:99:0:0:SpinBox:0:0:0
+batchLotsSkew=UINT64:SPINBOX:0:99:20:0:SpinBox:0:0:0
+maxLossRupeesSkew=UINT64:SPINBOX:0:9909999:200000:0:SpinBox:0:0:0
+squareoffSkew=UINT64:SPINBOX:0:2:0:0:SpinBox:1:0:0
+instanceIdSkew=UINT64:SPINBOX:0:99999999:0:0:SpinBox:0:0:0
+ivMeanFileSkew=STRING:/home/utrade/Utrade/muTrade_3.0_Linux_Converge/configs_bg/NIFTY_50-25_CE_Skew_mean.csv:LineEdit:0:0:0:0
+ivStdFileSkew=STRING:/home/utrade/Utrade/muTrade_3.0_Linux_Converge/configs_bg/NIFTY_50-25_CE_Skew_std.csv:LineEdit:0:0:0:0
+ivCountFileSkew=STRING:/home/utrade/Utrade/muTrade_3.0_Linux_Converge/configs_bg/NIFTY_50-25_CE_Skew_count.csv:LineEdit:0:0:0:0
+
+[OTHER]

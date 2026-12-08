@@ -1,0 +1,6 @@
+tradingSymbol,symbolId,netQty,buyQty,avgBuyPx,sellQty,avgSellPx,cashFlow,markPx,pnl
+NIFTY26AUG24000CE,500025,-3120,0,0.00,3120,135.97,424226.40,161.77,-80496.00
+NIFTY26AUG24000PE,500026,-3120,0,0.00,3120,123.87,386474.40,102.43,66892.80
+,,,,,,,TOTAL(gross),-13603.20
+,,,,,,,cost,1552.11
+,,,,,,,TOTAL(net),-15155.31

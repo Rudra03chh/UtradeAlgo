@@ -1,0 +1,25 @@
+[SYMBOL]
+symbolIdCEGammaShortingv5=UINT64:O:1:symbolIdCEGammaShortingv5
+Order Mode 1=UCHAR:0:0
+Acc Detail 1=ACCOUNT
+symbolIdPEGammaShortingv5=UINT64:O:1:symbolIdPEGammaShortingv5
+Order Mode 2=UCHAR:0:0
+Acc Detail 2=ACCOUNT
+
+[STRATEGY_PARAMS]
+entryHourGammaShortingv5=UINT64:SPINBOX:0:99:9:0:SpinBox:0:0:0
+entryMinGammaShortingv5=UINT64:SPINBOX:0:99:20:0:SpinBox:0:0:0
+qtyGammaShortingv5=UINT64:SPINBOX:0:999999:1300:Q:Quantity:0:0:0
+notionalGammaShortingv5=UINT64:SPINBOX:0:99999999:75000000:0:SpinBox:0:0:0
+lotSizeGammaShortingv5=UINT64:SPINBOX:0:99:65:0:SpinBox:0:0:0
+restOffsetX100GammaShortingv5=UINT64:SPINBOX:0:1000:0:0:SpinBox:0:0:0
+hedgeCooldownSecGammaShortingv5=UINT64:SPINBOX:0:99:0:0:SpinBox:0:0:0
+exitHourGammaShortingv5=UINT64:SPINBOX:0:99:15:0:SpinBox:0:0:0
+exitMinGammaShortingv5=UINT64:SPINBOX:0:99:20:0:SpinBox:0:0:0
+maxLossPointsGammaShortingv5=UINT64:SPINBOX:0:9999991:200000:0:SpinBox:0:0:0
+rateX1000GammaShortingv5=UINT64:SPINBOX:0:99:0:0:SpinBox:0:0:0
+strikeStepGammaShortingv5=UINT64:SPINBOX:0:10000:5000:0:SpinBox:0:0:0
+strikesRangeGammaShortingv5=UINT64:SPINBOX:0:99:40:0:SpinBox:0:0:0
+squareoffGammaShortingv5=UINT64:SPINBOX:0:2:0:0:SpinBox:1:0:0
+
+[OTHER]

@@ -1,0 +1,21 @@
+strategy = gs1  (id=4, suffix=GammaShortingv1)
+outDir   = out/gs1_20260814-121515.997
+
+strikeStep = 50
+strikesRange = 20
+entryHour = 9
+entryMin = 20
+qty = 65
+notional = 75000000
+entrySliceLots = 20
+lotSize = 65
+hedgeCooldownSec = 0
+rateX1000 = 0
+exitHour = 15
+exitMin = 20
+maxLossPoints = 200000
+batchLots = 20
+squareoff = 0
+tickMs = 100
+quiet = 0
+mdMode = 0
